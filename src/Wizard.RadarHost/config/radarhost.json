@@ -1,0 +1,18 @@
+{
+  "servers": [
+    {
+      "id": "ministation",
+      "address": "ss14://ss14.ministation.ru:1214",
+      "enabled": true,
+      "accounts_per_server": 1
+    }
+  ],
+  "scan_interval_sec": 30,
+  "radar_interval_sec": 5,
+  "discord_webhook_url": "",
+  "discord_min_interval_sec": 60,
+  "minimize_clients": true,
+  "ingest_bind": "127.0.0.1",
+  "ingest_port": 8792,
+  "ingest_token": "radarhost-dev-token"
+}

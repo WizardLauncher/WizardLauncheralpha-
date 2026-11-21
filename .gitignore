@@ -1,0 +1,19 @@
+bin/
+obj/
+.vs/
+*.user
+TestResults/
+node_modules/
+artifacts/
+.cursor/debug-*.log
+.cursor/*.txt
+# Portable server packs are huge; publish pulls them from artifacts/ payload.
+local-servers/*/
+!local-servers/README.md
+
+# Local secrets / MCP tokens — never commit
+.env
+.env.*
+!.env.example
+.cursor/mcp.local.json
+.cursor/discord-token*
