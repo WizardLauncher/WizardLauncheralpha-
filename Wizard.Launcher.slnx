@@ -1,0 +1,14 @@
+<Solution>
+  <Project Path="src/Wizard.PluginApi/Wizard.PluginApi.csproj" />
+  <Project Path="src/Wizard.Launcher.Core/Wizard.Launcher.Core.csproj" />
+  <Project Path="src/Wizard.Launcher.App/Wizard.Launcher.App.csproj" />
+  <Project Path="src/Wizard.Cheats.Melee.Logic/Wizard.Cheats.Melee.Logic.csproj" />
+  <Project Path="src/Wizard.PrivateApi/Wizard.PrivateApi.csproj" />
+  <Project Path="src/Wizard.RadarHost/Wizard.RadarHost.csproj" />
+  <Project Path="src/Wizard.ScannerHost/Wizard.ScannerHost.csproj" />
+  <Project Path="tests/Wizard.Launcher.Tests/Wizard.Launcher.Tests.csproj" />
+  <Project Path="samples/HelloPlugin/HelloPlugin.csproj" />
+  <Project Path="samples/MarseySample/MarseySample.csproj" />
+  <Project Path="samples/SafeGameClient/SafeGameClient.csproj" />
+  <Project Path="samples/EntryNreCheat/EntryNreCheat.csproj" />
+</Solution>

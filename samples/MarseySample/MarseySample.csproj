@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <!-- Без реального Lib.Harmony: атрибут-заглушка HarmonyPatch (DummyPatch.cs).
+       Настоящий 0Harmony в общем тестовом процессе перехватил бы подставной Harmony
+       из LegacyInjectorTests (PatchAll берёт первый HarmonyLib.Harmony в AppDomain)
+       и сделал бы базлайн нестабильным. Контракт «target missing» проверяется
+       подставным HarmonyLib.Harmony в самом тесте. -->
+
+</Project>

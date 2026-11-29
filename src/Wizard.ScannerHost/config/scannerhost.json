@@ -1,0 +1,17 @@
+{
+  "servers": [
+    {
+      "id": "ministation",
+      "address": "ss14://ss14.ministation.ru:1214",
+      "enabled": true,
+      "accounts_per_server": 1
+    }
+  ],
+  "scan_interval_sec": 30,
+  "ecs_merge_note_interval_sec": 60,
+  "minimize_clients": true,
+  "scan_cheat_id": "wizard-scan",
+  "unified_log_name": "scan.txt",
+  "proxies_file": "proxies.txt",
+  "accounts_file": "accounts.txt"
+}

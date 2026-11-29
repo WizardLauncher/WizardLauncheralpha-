@@ -1,0 +1,46 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>$(NoWarn);CA1416</NoWarn>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="10.0.0" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <!-- WebView2 тянет WPF-сборку и конфликт WindowsBase: тестам хватает WinForms.
+       Сам target — в корневом Directory.Build.targets. -->
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Wizard.Launcher.Core\Wizard.Launcher.Core.csproj" />
+    <!-- Хост тестируется напрямую: Program и MainForm видны через InternalsVisibleTo, LauncherOptions и так публичен. -->
+    <ProjectReference Include="..\..\src\Wizard.Launcher.App\Wizard.Launcher.App.csproj" />
+    <!-- Нужен реальный DLL с контрактом для тестов каталога и загрузчика: сборка кладёт его в выход тестов. -->
+    <ProjectReference Include="..\..\samples\HelloPlugin\HelloPlugin.csproj" />
+    <ProjectReference Include="..\..\samples\ForeignInitCheat\ForeignInitCheat.csproj" />
+    <ProjectReference Include="..\..\samples\NoEntryCheat\NoEntryCheat.csproj" />
+    <!-- Marsey-сэмпл: поля живых сборок + Entry; DLL попадает в output тестов для CheatLoaderTests. -->
+    <ProjectReference Include="..\..\samples\MarseySample\MarseySample.csproj" />
+    <!-- Безопасный GameClient-модуль: очередь InitMod и фейковый ModLoader в CheatLoaderTests. -->
+    <ProjectReference Include="..\..\samples\SafeGameClient\SafeGameClient.csproj" />
+    <!-- Чит с NRE в Entry: краш-сценарий «один плохой чит не останавливает остальные». -->
+    <ProjectReference Include="..\..\samples\EntryNreCheat\EntryNreCheat.csproj" />
+    <ProjectReference Include="..\..\src\Wizard.Cheats.Melee.Logic\Wizard.Cheats.Melee.Logic.csproj" />
+    <ProjectReference Include="..\..\src\Wizard.PrivateApi\Wizard.PrivateApi.csproj" />
+  </ItemGroup>
+
+</Project>

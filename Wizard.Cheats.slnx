@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="src/Wizard.PluginApi/Wizard.PluginApi.csproj" />
+  <Project Path="src/Wizard.Cheats.Melee/Wizard.Cheats.Melee.csproj" />
+  <Project Path="src/Wizard.Cheats.Scan/Wizard.Cheats.Scan.csproj" />
+  <Project Path="src/Wizard.Cheats.Radar/Wizard.Cheats.Radar.csproj" />
+  <Project Path="samples/WizardLabel/WizardLabel.csproj" />
+</Solution>

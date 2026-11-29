@@ -1,0 +1,20 @@
+bin/
+obj/
+.vs/
+*.user
+TestResults/
+node_modules/
+artifacts/
+dist/
+.cursor/
+.playwright-mcp/
+__pycache__/
+*.pyc
+# Portable server packs are huge; publish pulls them from artifacts/ payload.
+local-servers/*/
+!local-servers/README.md
+
+# Local secrets / MCP tokens - never commit
+.env
+.env.*
+!.env.example

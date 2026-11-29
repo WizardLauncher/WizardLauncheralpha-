@@ -1,0 +1,18 @@
+<Project>
+  <PropertyGroup>
+    <Version>2.0.0</Version>
+    <AssemblyVersion>2.0.0.0</AssemblyVersion>
+    <FileVersion>2.0.0.0</FileVersion>
+    <InformationalVersion>2.0.0</InformationalVersion>
+    <Product>Wizard Launcher</Product>
+    <Company>Wizard</Company>
+    <Authors>Wizard</Authors>
+  </PropertyGroup>
+
+  <PropertyGroup>
+    <!-- Client bin used by cheat/sample projects that compile against SS14 client assemblies.
+         Override via MSBuild property -p:ClientBin=... or environment variable WIZARD_CLIENT_BIN. -->
+    <WizardClientBin Condition="'$(WizardClientBin)' == ''">$(ClientBin)</WizardClientBin>
+    <WizardClientBin Condition="'$(WizardClientBin)' == ''">$(WIZARD_CLIENT_BIN)</WizardClientBin>
+  </PropertyGroup>
+</Project>
